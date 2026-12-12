@@ -29,7 +29,7 @@ COMPOSE_RUN         = $(COMPOSE) run --rm --build
 # Every Go command runs in this image: Docker is the only supported way to
 # work on this repo, so there is no host toolchain to keep in step. Also
 # pinned in builder/Dockerfile.
-GO_IMAGE            = golang:1.27.4@sha256:205c7636d74e0ffbe3d007162df7d74f859f5a8c8322dfb9f907977686c126cf
+GO_IMAGE            = golang:1.27.5@sha256:69a66737734b5ce5a8fd0d5f4a6f2cfa052d4c5771d9617947b0603680551deb
 # Runs as whoever ran make, so files it writes in the tree belong to them.
 GO_RUN              = docker run --rm -u $(DOCKER_USER) -e HOME=/tmp -e GOCACHE=/tmp/go-build \
                       -e GOPATH=/tmp/go -v $(CURDIR)/builder:/src -w /src $(GO_IMAGE)

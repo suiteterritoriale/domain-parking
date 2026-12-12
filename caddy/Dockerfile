@@ -6,10 +6,10 @@
 # in the repo. See certmagic-s3/VENDORED.md for the local changes on top of
 # upstream.
 
-# Digests resolved on 2026-11-18. GO_IMAGE is also pinned in the Makefile and
+# Digests resolved on 2026-12-12. GO_IMAGE is also pinned in the Makefile and
 # builder/Dockerfile.
-ARG GO_IMAGE=golang:1.27.4@sha256:205c7636d74e0ffbe3d007162df7d74f859f5a8c8322dfb9f907977686c126cf
-ARG DISTROLESS_STATIC_IMAGE=gcr.io/distroless/static-debian13:nonroot@sha256:aafe993665bf6200db38a02c11a9351e782a84b6a45e7f33b6695638c88e3931
+ARG GO_IMAGE=golang:1.27.5@sha256:69a66737734b5ce5a8fd0d5f4a6f2cfa052d4c5771d9617947b0603680551deb
+ARG DISTROLESS_STATIC_IMAGE=gcr.io/distroless/static-debian13:nonroot@sha256:8ce6dd87e9823c5b48dcfb2c8604714ccb351ce59607327bcc4957448da279b5
 
 FROM ${GO_IMAGE} AS build
 
